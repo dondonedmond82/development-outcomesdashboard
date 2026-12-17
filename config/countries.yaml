@@ -1,0 +1,53 @@
+# Sub-Saharan African countries (ISO3 code: name), as grouped by the World Bank.
+start_year: 2000
+end_year: 2024
+
+countries:
+  AGO: Angola
+  BEN: Benin
+  BWA: Botswana
+  BFA: Burkina Faso
+  BDI: Burundi
+  CPV: Cabo Verde
+  CMR: Cameroon
+  CAF: Central African Republic
+  TCD: Chad
+  COM: Comoros
+  COD: Congo, Dem. Rep.
+  COG: Congo, Rep.
+  CIV: Cote d'Ivoire
+  GNQ: Equatorial Guinea
+  ERI: Eritrea
+  SWZ: Eswatini
+  ETH: Ethiopia
+  GAB: Gabon
+  GMB: Gambia, The
+  GHA: Ghana
+  GIN: Guinea
+  GNB: Guinea-Bissau
+  KEN: Kenya
+  LSO: Lesotho
+  LBR: Liberia
+  MDG: Madagascar
+  MWI: Malawi
+  MLI: Mali
+  MRT: Mauritania
+  MUS: Mauritius
+  MOZ: Mozambique
+  NAM: Namibia
+  NER: Niger
+  NGA: Nigeria
+  RWA: Rwanda
+  STP: Sao Tome and Principe
+  SEN: Senegal
+  SYC: Seychelles
+  SLE: Sierra Leone
+  SOM: Somalia
+  ZAF: South Africa
+  SSD: South Sudan
+  SDN: Sudan
+  TZA: Tanzania
+  TGO: Togo
+  UGA: Uganda
+  ZMB: Zambia
+  ZWE: Zimbabwe

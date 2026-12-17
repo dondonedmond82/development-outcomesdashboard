@@ -1,0 +1,64 @@
+# World Development Indicators (WDI) used by the dashboard, grouped by outcome area.
+# direction: "up" means a higher value is better, "down" means a lower value is better.
+# Indicator codes come from the World Bank Data API: https://data.worldbank.org/indicator
+
+outcome_areas:
+  education:
+    label: Education
+    indicators:
+      - code: SE.PRM.CMPT.ZS
+        name: Primary completion rate (% of relevant age group)
+        unit: "%"
+        direction: up
+      - code: SE.SEC.ENRR
+        name: School enrollment, secondary (% gross)
+        unit: "%"
+        direction: up
+
+  jobs:
+    label: Jobs
+    indicators:
+      - code: SL.EMP.TOTL.SP.ZS
+        name: Employment to population ratio, 15+ (%)
+        unit: "%"
+        direction: up
+      - code: SL.UEM.TOTL.ZS
+        name: Unemployment, total (% of labor force)
+        unit: "%"
+        direction: down
+
+  climate:
+    label: Climate
+    indicators:
+      - code: EG.ELC.ACCS.ZS
+        name: Access to electricity (% of population)
+        unit: "%"
+        direction: up
+      - code: EG.FEC.RNEW.ZS
+        name: Renewable energy consumption (% of total final energy consumption)
+        unit: "%"
+        direction: up
+
+  gender:
+    label: Gender
+    indicators:
+      - code: SG.GEN.PARL.ZS
+        name: Proportion of seats held by women in national parliaments (%)
+        unit: "%"
+        direction: up
+      - code: SL.TLF.CACT.FE.ZS
+        name: Labor force participation rate, female (% of female population 15+)
+        unit: "%"
+        direction: up
+
+  youth:
+    label: Youth
+    indicators:
+      - code: SL.UEM.1524.ZS
+        name: Unemployment, youth total (% of labor force ages 15-24)
+        unit: "%"
+        direction: down
+      - code: SE.SEC.CMPT.LO.ZS
+        name: Lower secondary completion rate (% of relevant age group)
+        unit: "%"
+        direction: up

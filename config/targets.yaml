@@ -1,0 +1,41 @@
+# Baselines and targets used to track progress.
+# - baseline_year: the year progress is measured from (the closest year with data is used,
+#   up to `baseline_window` years either side).
+# - target_year / target: the value each country should reach by that year.
+# `defaults` apply to every indicator unless the indicator sets its own values.
+# `countries` lets you set a different target for one country (ISO3 code).
+# These targets are examples for the portfolio project. Replace them with official targets
+# (national plans, SDGs) for real use.
+
+defaults:
+  baseline_year: 2015
+  baseline_window: 2
+  target_year: 2030
+
+indicators:
+  SE.PRM.CMPT.ZS:
+    target: 100
+  SE.SEC.ENRR:
+    target: 75
+  SL.EMP.TOTL.SP.ZS:
+    target: 70
+  SL.UEM.TOTL.ZS:
+    target: 5
+  EG.ELC.ACCS.ZS:
+    target: 100
+  EG.FEC.RNEW.ZS:
+    target: 60
+  SG.GEN.PARL.ZS:
+    target: 50
+  SL.TLF.CACT.FE.ZS:
+    target: 65
+  SL.UEM.1524.ZS:
+    target: 10
+  SE.SEC.CMPT.LO.ZS:
+    target: 80
+
+countries:
+  # Example of a country-specific target:
+  # RWA:
+  #   SG.GEN.PARL.ZS:
+  #     target: 60
